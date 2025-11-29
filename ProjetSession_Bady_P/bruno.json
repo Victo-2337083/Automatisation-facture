@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "ProjetSession_Bady_P",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

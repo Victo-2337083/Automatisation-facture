@@ -1,0 +1,39 @@
+meta {
+  name: adBC
+  type: http
+  seq: 6
+}
+
+post {
+  url: http://localhost:3000/api/bonsdecommande
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "bon": {
+      "numeroBC": 2025002, 
+      "dateBC": "2025-10-17T00:00:00.000Z",
+      "fournisseurId": "653b6f12d8a5c9a1e0f0f1f0", 
+      "utilisateurId": "653b6f12d8a5c9a1e0f0f0f0", 
+      "statut": "En cours",
+      "montantTotal": 750.00,
+      "devise": "CAD",
+      "articles": [
+        {
+          "description": "Boîte de 500 stylos",
+          "quantite": 3,
+          "prixUnitaire": 250.00,
+          "totalLigne": 750.00
+        }
+      ],
+      "adresseLivraison": "456 Rue du Bureau",
+      "conditionsPaiement": "Net 60 jours"
+    }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

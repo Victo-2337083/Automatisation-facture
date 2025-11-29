@@ -1,0 +1,15 @@
+meta {
+  name: getAllFacture
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://localhost:3000/api/factures
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

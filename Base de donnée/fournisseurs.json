@@ -1,0 +1,36 @@
+[
+  {
+    "_id": { "$oid": "653b6f12d8a5c9a1e0f0f1f0" },
+    "nomEntreprise": "TechFournitures Inc.",
+    "adresse": "1001 Boulevard Industriel",
+    "ville": "Montréal",
+    "pays": "Canada",
+    "codePostal": "H1A 1A1",
+    "telephone": "+15145551234",
+    "email": "contact@techfournitures.com",
+    "contactPrincipal": {
+      "nom": "Lavoie",
+      "prenom": "Marc",
+      "email": "marc.lavoie@techfournitures.com",
+      "telephone": "+15145551235"
+    },
+    "categorie": "Matériel Informatique"
+  },
+  {
+    "_id": { "$oid": "653b6f12d8a5c9a1e0f0f1f1" },
+    "nomEntreprise": "BureauPlus Services",
+    "adresse": "25 Rue du Commerce",
+    "ville": "Québec",
+    "pays": "Canada",
+    "codePostal": "G1R 0A0",
+    "telephone": "+14185559876",
+    "email": "info@bureauplus.ca",
+    "contactPrincipal": {
+      "nom": "Tremblay",
+      "prenom": "Sophie",
+      "email": "sophie.tremblay@bureauplus.ca",
+      "telephone": "+14185559877"
+    },
+    "categorie": "Mobilier de Bureau"
+  }
+]

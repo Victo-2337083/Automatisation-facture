@@ -1,0 +1,822 @@
+{
+  "name": "ProjetSession_Bady_P",
+  "version": "1",
+  "items": [
+    {
+      "type": "folder",
+      "name": "Bons de Commande",
+      "filename": "Bons de Commande",
+      "seq": 3,
+      "root": {
+        "request": {
+          "auth": {
+            "mode": "inherit"
+          }
+        },
+        "meta": {
+          "name": "Bons de Commande",
+          "seq": 3
+        }
+      },
+      "items": [
+        {
+          "type": "http",
+          "name": "adBC",
+          "filename": "adBC.bru",
+          "seq": 6,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/bonsdecommande",
+            "method": "POST",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "json",
+              "json": "{\n  \"bon\": {\n    \"numeroBC\": 2025002, \n    \"dateBC\": \"2025-10-17T00:00:00.000Z\",\n    \"fournisseurId\": \"653b6f12d8a5c9a1e0f0f1f0\", \n    \"utilisateurId\": \"653b6f12d8a5c9a1e0f0f0f0\", \n    \"statut\": \"En cours\",\n    \"montantTotal\": 750.00,\n    \"devise\": \"CAD\",\n    \"articles\": [\n      {\n        \"description\": \"Boîte de 500 stylos\",\n        \"quantite\": 3,\n        \"prixUnitaire\": 250.00,\n        \"totalLigne\": 750.00\n      }\n    ],\n    \"adresseLivraison\": \"456 Rue du Bureau\",\n    \"conditionsPaiement\": \"Net 60 jours\"\n  }\n}",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "getAllBC",
+          "filename": "getAllBC.bru",
+          "seq": 1,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/bonsdecommande",
+            "method": "GET",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "none",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "getByNumberBC",
+          "filename": "getByNumberBC.bru",
+          "seq": 2,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/bonsdecommande/2025001",
+            "method": "GET",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "none",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "getByStatutBC",
+          "filename": "getByStatutBC.bru",
+          "seq": 3,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/bonsdecommande/statut/Livré",
+            "method": "GET",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "none",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "updateBC",
+          "filename": "updateBC.bru",
+          "seq": 5,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/bonsdecommande",
+            "method": "PUT",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "json",
+              "json": "{\n  \"bon\": {\n    \"numeroBC\": 2025001, \n    \"dateBC\": \"2025-01-15T00:00:00.000Z\",\n    \"fournisseurId\": \"653b6f12d8a5c9a1e0f0f1f0\", \n    \"utilisateurId\": \"653b6f12d8a5c9a1e0f0f0f0\", \n    \"statut\": \"Facturé\", \n    \"montantTotal\": 2000.00,\n    \"devise\": \"CAD\",\n    \"articles\": [\n      {\n        \"description\": \"Écrans 27 pouces\",\n        \"quantite\": 4,\n        \"prixUnitaire\": 500.00,\n        \"totalLigne\": 2000.00\n      }\n    ],\n    \"adresseLivraison\": \"123 Rue Principale\",\n    \"conditionsPaiement\": \"Net 30 jours\"\n  }\n}",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "name": "Fournisseurs",
+      "filename": "Fournisseurs",
+      "seq": 2,
+      "root": {
+        "request": {
+          "auth": {
+            "mode": "inherit"
+          }
+        },
+        "meta": {
+          "name": "Fournisseurs",
+          "seq": 2
+        }
+      },
+      "items": [
+        {
+          "type": "http",
+          "name": "addFournisseur",
+          "filename": "addFournisseur.bru",
+          "seq": 4,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/fournisseurs",
+            "method": "POST",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "json",
+              "json": "{\n  \"fournisseur\": {\n    \"nomEntreprise\": \"ServicesLogistiques SARL\",\n    \"adresse\": \"789 Rue de l'Entrepôt\",\n    \"ville\": \"Laval\",\n    \"pays\": \"Canada\",\n    \"codePostal\": \"H7N 0A0\",\n    \"telephone\": \"+14501234567\",\n    \"email\": \"contact@logistique.com\",\n    \"contactPrincipal\": {\n      \"nom\": \"Gagnon\",\n      \"prenom\": \"Jean\",\n      \"email\": \"jean.gagnon@logistique.com\",\n      \"telephone\": \"+14501234568\"\n    },\n    \"categorie\": \"Logistique\"\n  }\n}",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "getAllFournisseur",
+          "filename": "getAllFournisseur.bru",
+          "seq": 3,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/fournisseurs",
+            "method": "GET",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "none",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "getByCategorieFournisseur",
+          "filename": "getByCategorieFournisseur.bru",
+          "seq": 3,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/fournisseurs/categorie/Matériel%20Informatique",
+            "method": "GET",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "none",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "getByNameFournisseur",
+          "filename": "getByNameFournisseur.bru",
+          "seq": 2,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/fournisseurs/TechFournitures%20Inc.",
+            "method": "GET",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "none",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "updateFournisseur",
+          "filename": "updateFournisseur.bru",
+          "seq": 5,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/fournisseurs",
+            "method": "PUT",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "json",
+              "json": "{\n  \"fournisseur\": {\n    \"nomEntreprise\": \"BureauPlus Services\", \n    \"adresse\": \"25 Rue du Commerce\",\n    \"ville\": \"Québec\",\n    \"pays\": \"Canada\",\n    \"codePostal\": \"G1R 0A0\",\n    \"telephone\": \"+14185559876\",\n    \"email\": \"info@bureauplus.ca\",\n    \"contactPrincipal\": {\n      \"nom\": \"Tremblay\",\n      \"prenom\": \"Sophie\",\n      \"email\": \"sophie.tremblay@bureauplus.ca\",\n      \"telephone\": \"+14185559877\"\n    },\n    \"categorie\": \"Mobilier et Papeterie\" \n  }\n}",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "name": "Utilisateurs",
+      "filename": "Utilisateurs",
+      "seq": 4,
+      "root": {
+        "request": {
+          "auth": {
+            "mode": "inherit"
+          }
+        },
+        "meta": {
+          "name": "Utilisateurs",
+          "seq": 4
+        }
+      },
+      "items": [
+        {
+          "type": "http",
+          "name": "addUser",
+          "filename": "addUser.bru",
+          "seq": 3,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/utilisateurs",
+            "method": "POST",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "json",
+              "json": "{\n  \"utilisateur\": {\n    \"id\": \"A002\", \n    \"nom\": \"Dupont\", \n    \"prenom\": \"AlicINE\",\n    \"email\": \"b.alice.dupont@entreprise.com\",\n    \"motDePasse\": \"motdepasse_hashé_admin\", \n    \"role\": \"Comptable\",  \n    \"statut\": \"Inactif\"\n  }\n}",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "getAllUser",
+          "filename": "getAllUser.bru",
+          "seq": 1,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/utilisateurs",
+            "method": "GET",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "none",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "getByEmailUser",
+          "filename": "getByEmailUser.bru",
+          "seq": 2,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/utilisateurs/alice.dupont@entreprise.com",
+            "method": "GET",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "none",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "getByRoleUser",
+          "filename": "getByRoleUser.bru",
+          "seq": 2,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/utilisateurs/role/Comptable",
+            "method": "GET",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "none",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "updateUser",
+          "filename": "updateUser.bru",
+          "seq": 4,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/utilisateurs",
+            "method": "PUT",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "json",
+              "json": "{\n  \"utilisateur\": {\n    \"id\": \"A001\", \n    \"nom\": \"Dupont\", \n    \"prenom\": \"Alice\",\n    \"email\": \"alice.dupont@entreprise.com\",\n    \"motDePasse\": \"motdepasse_hashé_admin\", \n    \"role\": \"Comptable\",  \n    \"statut\": \"Inactif\"\n  }\n}",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "name": "Routes Factures",
+      "filename": "Routes Factures",
+      "seq": 5,
+      "root": {
+        "request": {
+          "auth": {
+            "mode": "inherit"
+          }
+        },
+        "meta": {
+          "name": "Routes Factures",
+          "seq": 5
+        }
+      },
+      "items": [
+        {
+          "type": "http",
+          "name": "addFacture",
+          "filename": "addFacture.bru",
+          "seq": 3,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/factures",
+            "method": "POST",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "json",
+              "json": "{\n  \"facture\": {\n    \"numeroFacture\": 985432,\n    \"dateFacture\": \"2025-03-05T00:00:00.000Z\",\n    \"dateEcheance\": \"2025-04-19T00:00:00.000Z\", \n    \"fournisseurId\": \"653b6f12d8a5c9a1e0f0f1f0\", \n    \"utilisateurId\": \"653b6f12d8a5c9a1e0f0f0f1\", \n    \"statut\": \"En attente\",\n    \"modePaiement\": \"Virement\", \n    \"devise\": \"CAD\",\n    \"montantHT\": 500.00, \n    \"montantTVA\": 75.00, \n    \"montantTTC\": 575.00, \n    \"articles\": [\n      {\n        \"description\": \"Souris et claviers sans fil\",\n        \"quantite\": 10,\n        \"prixUnitaire\": 50.00,\n        \"totalLigneHT\": 500.00,\n        \"totalLigne\": 500.00, \n        \"tauxTVA\": 15       \n      }\n    ],\n    \"conditionsPaiement\": \"45 jours\"\n  }\n}",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "getAllFacture",
+          "filename": "getAllFacture.bru",
+          "seq": 1,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/factures",
+            "method": "GET",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "none",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "getByNumberFacture",
+          "filename": "getByNumberFacture.bru",
+          "seq": 2,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/factures/985432",
+            "method": "GET",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "none",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "getByServiceFacture",
+          "filename": "getByServiceFacture.bru",
+          "seq": 5,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/services/Table%20de%20bureau%20ergonomique",
+            "method": "GET",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "none",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "updateFacture",
+          "filename": "updateFacture.bru",
+          "seq": 4,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/factures",
+            "method": "PUT",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "json",
+              "json": "{\n  \"facture\": {\n    \"numeroFacture\": 2025010, \n    \"dateFacture\": \"2025-02-01T00:00:00.000Z\",\n    \"fournisseurId\": \"653b6f12d8a5c9a1e0f0f1f1\", \n    \"utilisateurId\": \"653b6f12d8a5c9a1e0f0f0f1\", \n    \"statut\": \"Payée\", /* CORRIGÉ: Utilisez un statut valide de votre Enum */\n    \"montantTotalHT\": 1500.00,\n    \"montantTVA\": 225.00,\n    \"montantTotalTTC\": 1725.00,\n    \"devise\": \"CAD\",\n    \"articles\": [\n      {\n        \"description\": \"Table de bureau ergonomique\",\n        \"quantite\": 3,\n        \"prixUnitaire\": 500.00,\n        \"totalLigneHT\": 1500.00,\n        \"totalLigne\": 1500.00,\n        \"tauxTVA\": 15       \n      }\n    ],\n    \"conditionsPaiement\": \"30 jours\"\n  }\n}",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "inherit"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "name": "jwt",
+      "filename": "jwt",
+      "seq": 6,
+      "root": {
+        "request": {
+          "auth": {
+            "mode": "bearer",
+            "bearer": {
+              "token": "{{jwttoken}}"
+            }
+          }
+        },
+        "meta": {
+          "name": "jwt"
+        }
+      },
+      "items": [
+        {
+          "type": "http",
+          "name": "Générer jeton",
+          "filename": "Générer jeton.bru",
+          "seq": 1,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/generatetoken",
+            "method": "POST",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "json",
+              "json": "{\n  \"userLogin\": {\n    \"email\": \"alice.dupont@entreprise.com\",\n    \"motDePasse\": \"motdepasse_hashé_admin\"\n  }\n}",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {
+              "req": "\n",
+              "res": "bru.setEnvVar(\"jwttoken\", res.body.token)"
+            },
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "none"
+            }
+          }
+        },
+        {
+          "type": "http",
+          "name": "tt",
+          "filename": "tt.bru",
+          "seq": 2,
+          "settings": {
+            "encodeUrl": true,
+            "timeout": 0
+          },
+          "tags": [],
+          "request": {
+            "url": "http://localhost:3000/api/fournisseurs",
+            "method": "GET",
+            "headers": [],
+            "params": [],
+            "body": {
+              "mode": "none",
+              "formUrlEncoded": [],
+              "multipartForm": [],
+              "file": []
+            },
+            "script": {},
+            "vars": {},
+            "assertions": [],
+            "tests": "",
+            "docs": "",
+            "auth": {
+              "mode": "bearer",
+              "bearer": {
+                "token": "{{jwttoken}}"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "environments": [],
+  "root": {
+    "request": {
+      "auth": {
+        "mode": "bearer",
+        "bearer": {
+          "token": "{{jwttoken}}"
+        }
+      }
+    }
+  },
+  "brunoConfig": {
+    "version": "1",
+    "name": "ProjetSession_Bady_P",
+    "type": "collection",
+    "ignore": [
+      "node_modules",
+      ".git"
+    ],
+    "size": 0.007961273193359375,
+    "filesCount": 26
+  }
+}

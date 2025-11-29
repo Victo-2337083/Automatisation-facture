@@ -1,0 +1,21 @@
+[
+  {
+    "numeroBC": 2025001,
+    "dateBC": "2025-01-15T00:00:00.000Z",
+    "fournisseurId": { "$oid": "653b6f12d8a5c9a1e0f0f1f0" },
+    "utilisateurId": { "$oid": "653b6f12d8a5c9a1e0f0f0f0" },
+    "statut": "Livré",
+    "montantTotal": 2000.00,
+    "devise": "CAD",
+    "articles": [
+      {
+        "description": "Écrans 27 pouces",
+        "quantite": 4,
+        "prixUnitaire": 500.00,
+        "totalLigne": 2000.00
+      }
+    ],
+    "adresseLivraison": "123 Rue Principale",
+    "conditionsPaiement": "Net 30 jours"
+  }
+]

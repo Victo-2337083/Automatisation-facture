@@ -1,0 +1,36 @@
+meta {
+  name: updateFournisseur
+  type: http
+  seq: 5
+}
+
+put {
+  url: http://localhost:3000/api/fournisseurs
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "fournisseur": {
+      "nomEntreprise": "BureauPlus Services", 
+      "adresse": "25 Rue du Commerce",
+      "ville": "Québec",
+      "pays": "Canada",
+      "codePostal": "G1R 0A0",
+      "telephone": "+14185559876",
+      "email": "info@bureauplus.ca",
+      "contactPrincipal": {
+        "nom": "Tremblay",
+        "prenom": "Sophie",
+        "email": "sophie.tremblay@bureauplus.ca",
+        "telephone": "+14185559877"
+      },
+      "categorie": "Mobilier et Papeterie" 
+    }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

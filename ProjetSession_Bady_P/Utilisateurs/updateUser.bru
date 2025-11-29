@@ -1,0 +1,29 @@
+meta {
+  name: updateUser
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:3000/api/utilisateurs
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "utilisateur": {
+      "id": "A001", 
+      "nom": "Dupont", 
+      "prenom": "Alice",
+      "email": "alice.dupont@entreprise.com",
+      "motDePasse": "motdepasse_hashé_admin", 
+      "role": "Comptable",  
+      "statut": "Inactif"
+    }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

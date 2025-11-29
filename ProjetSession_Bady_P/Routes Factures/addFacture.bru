@@ -1,0 +1,44 @@
+meta {
+  name: addFacture
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:3000/api/factures
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "facture": {
+      "numeroFacture": 985432,
+      "dateFacture": "2025-03-05T00:00:00.000Z",
+      "dateEcheance": "2025-04-19T00:00:00.000Z", 
+      "fournisseurId": "653b6f12d8a5c9a1e0f0f1f0", 
+      "utilisateurId": "653b6f12d8a5c9a1e0f0f0f1", 
+      "statut": "En attente",
+      "modePaiement": "Virement", 
+      "devise": "CAD",
+      "montantHT": 500.00, 
+      "montantTVA": 75.00, 
+      "montantTTC": 575.00, 
+      "articles": [
+        {
+          "description": "Souris et claviers sans fil",
+          "quantite": 10,
+          "prixUnitaire": 50.00,
+          "totalLigneHT": 500.00,
+          "totalLigne": 500.00, 
+          "tauxTVA": 15       
+        }
+      ],
+      "conditionsPaiement": "45 jours"
+    }
+  }
+}
+
+settings {
+  encodeUrl: true
+}
